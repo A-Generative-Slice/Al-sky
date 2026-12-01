@@ -37,7 +37,7 @@ const SECTOR_SPOTLIGHTS = [
     title: 'Oil & Gas, Petrochemical, MEP & HVAC Engineering',
     description:
       'Trade-tested engineers, electrical and mechanical supervisors, HVAC specialists, and coded welders supporting major energy, utility, and building maintenance projects across the Gulf.',
-    image: '/images/sector-engineering.jpg',
+    image: './images/sector-engineering.jpg',
     imageAlt: 'Certified engineers inspecting industrial piping and MEP plant controls',
     roles: ['Electrical Supervisor', 'Mechanical Supervisor', 'HVAC & MEP Supervisor', 'Welder 3G & 6G'],
     sectorName: 'MEP & HVAC',
@@ -48,7 +48,7 @@ const SECTOR_SPOTLIGHTS = [
     title: 'Hotels, Industrial Catering, FMCG & Healthcare',
     description:
       'Service-trained chefs, culinary personnel, hotel operations teams, and allied facility support staff vetted for international hospitality brands, camps, and healthcare environments.',
-    image: '/images/sector-hospitality.jpg',
+    image: './images/sector-hospitality.jpg',
     imageAlt: 'Hospitality chefs and culinary specialists plating service in a resort kitchen',
     roles: ['Hotel Cook', 'Catering Staff', 'Office Boy / Cashier', 'Healthcare Support'],
     sectorName: 'Hotel Operations',
@@ -59,7 +59,7 @@ const SECTOR_SPOTLIGHTS = [
     title: 'Civil Infrastructure, Manufacturing & Global Logistics',
     description:
       'Civil supervisors, CNC and heavy machine operators, and licensed LMV/HMV drivers mobilized for high-output industrial plants, port operations, and civil construction sites.',
-    image: '/images/sector-logistics.jpg',
+    image: './images/sector-logistics.jpg',
     imageAlt: 'Modern international cargo port and freight logistics terminal in daylight',
     roles: ['Civil Supervisor', 'Machine Operators', 'LMV & HMV Drivers', 'Helpers / Cleaners'],
     sectorName: 'Logistics & Supply Chain',
@@ -151,7 +151,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenCallback }
             >
               <div className="media-frame rounded-2xl overflow-hidden border border-slate-200/80 bg-[#F4F6F9]">
                 <img
-                  src="/images/hero-workforce.jpg"
+                  src="./images/hero-workforce.jpg"
                   alt="Indian civil and MEP engineers reviewing blueprints overlooking a GCC skyline"
                   className="w-full h-[220px] sm:h-[310px] lg:h-[340px] xl:h-[380px] object-cover"
                 />
@@ -330,7 +330,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenCallback }
 
               <div className="media-frame rounded-2xl overflow-hidden border border-slate-200/80">
                 <img
-                  src="/images/corporate-briefing.jpg"
+                  src="./images/corporate-briefing.jpg"
                   alt="AL SKY Overseas recruitment planning and engineering coordination suite"
                   className="w-full h-56 sm:h-64 object-cover"
                 />
@@ -481,7 +481,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenCallback }
             <div className="lg:col-span-5 rounded-2xl overflow-hidden bg-[#0D1B2E] text-white flex flex-col justify-between">
               <div className="media-frame overflow-hidden">
                 <img
-                  src="/images/gcc-infrastructure.jpg"
+                  src="./images/gcc-infrastructure.jpg"
                   alt="Industrial facility and Gulf commercial skyline"
                   className="w-full h-56 object-cover"
                 />

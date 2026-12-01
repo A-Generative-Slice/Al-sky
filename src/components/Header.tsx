@@ -69,7 +69,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate, onOpenC
               className="inline-flex items-center gap-1.5 text-emerald-300 hover:text-emerald-200 font-medium transition-colors"
             >
               <img
-                src="/images/whatsapp-icon.png"
+                src="./images/whatsapp-icon.png"
                 alt=""
                 aria-hidden="true"
                 className="w-4 h-4 rounded-[4px] object-cover shrink-0"

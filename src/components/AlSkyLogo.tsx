@@ -16,7 +16,7 @@ export const AlSkyLogo: React.FC<AlSkyLogoProps> = ({ variant = 'light', classNa
         }`}
       >
         <img
-          src="/images/alsky-logo.png"
+          src="./images/alsky-logo.png"
           alt="AL SKY Overseas Recruitment Consultants logo"
           className={isDark ? 'h-8 w-auto object-contain' : 'h-9 sm:h-10 w-auto object-contain'}
         />

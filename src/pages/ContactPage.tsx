@@ -173,7 +173,7 @@ export const ContactPage: React.FC = () => {
                   className="inline-flex items-center gap-1.5 min-h-[40px] px-4 py-2 rounded-[10px] bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition-colors"
                 >
                   <img
-                    src="/images/whatsapp-icon.png"
+                    src="./images/whatsapp-icon.png"
                     alt=""
                     aria-hidden="true"
                     className="w-4 h-4 rounded-[4px] object-cover"
@@ -485,7 +485,7 @@ export const ContactPage: React.FC = () => {
                       className="min-h-[44px] py-3 px-4 rounded-[10px] bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
                     >
                       <img
-                        src="/images/whatsapp-icon.png"
+                        src="./images/whatsapp-icon.png"
                         alt=""
                         aria-hidden="true"
                         className="w-4 h-4 rounded-[4px] object-cover"

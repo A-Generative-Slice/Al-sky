@@ -87,7 +87,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenCallback }) =>
             <div className="lg:col-span-5 space-y-4">
               <div className="media-frame rounded-2xl overflow-hidden border border-slate-200/80">
                 <img
-                  src="/images/gcc-infrastructure.jpg"
+                  src="./images/gcc-infrastructure.jpg"
                   alt="GCC industrial and commercial urban skyline"
                   className="w-full h-56 sm:h-64 object-cover"
                 />

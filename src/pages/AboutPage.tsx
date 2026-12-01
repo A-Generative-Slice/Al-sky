@@ -48,7 +48,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate, onOpenCallback
               <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-[#F4F6F9]">
                 <div className="media-frame overflow-hidden">
                   <img
-                    src="/images/hero-workforce.jpg"
+                    src="./images/hero-workforce.jpg"
                     alt="Indian engineers reviewing site plans overlooking a Gulf skyline"
                     className="w-full h-64 sm:h-80 object-cover"
                   />

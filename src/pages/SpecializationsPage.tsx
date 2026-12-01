@@ -21,17 +21,17 @@ type GroupFilter = 'all' | SpecializationSector['group'];
 
 const SECTOR_PHOTOS: Record<SpecializationSector['group'], { src: string; alt: string; title: string }> = {
   engineering: {
-    src: '/images/sector-engineering.jpg',
+    src: './images/sector-engineering.jpg',
     alt: 'Industrial engineering and MEP technicians inspecting process equipment',
     title: 'Energy, MEP & Technical',
   },
   industrial: {
-    src: '/images/sector-logistics.jpg',
+    src: './images/sector-logistics.jpg',
     alt: 'International port logistics and industrial infrastructure',
     title: 'Construction, Manufacturing & Logistics',
   },
   'hospitality-health': {
-    src: '/images/sector-hospitality.jpg',
+    src: './images/sector-hospitality.jpg',
     alt: 'Culinary and hospitality operations in a resort kitchen',
     title: 'Hospitality, Catering & Healthcare',
   },

@@ -41,7 +41,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenCallback }) =>
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-[10px] bg-white/10 hover:bg-white/15 text-emerald-300 text-xs font-medium transition-colors"
               >
                 <img
-                  src="/images/whatsapp-icon.png"
+                  src="./images/whatsapp-icon.png"
                   alt=""
                   aria-hidden="true"
                   className="w-4 h-4 rounded-[4px] object-cover shrink-0"

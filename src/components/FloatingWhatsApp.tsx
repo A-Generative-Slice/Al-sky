@@ -38,7 +38,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenCallba
             <div className="bg-[#0D1B2E] text-white px-4 py-3.5 flex items-center justify-between gap-3">
               <div className="flex items-center gap-2.5 min-w-0">
                 <img
-                  src="/images/whatsapp-icon.png"
+                  src="./images/whatsapp-icon.png"
                   alt=""
                   aria-hidden="true"
                   className="w-7 h-7 rounded-[7px] object-cover shrink-0"
@@ -97,7 +97,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenCallba
                 >
                   <span className="inline-flex items-center gap-2">
                     <img
-                      src="/images/whatsapp-icon.png"
+                      src="./images/whatsapp-icon.png"
                       alt=""
                       aria-hidden="true"
                       className="w-4 h-4 rounded-[4px] object-cover"
@@ -135,7 +135,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenCallba
       >
         <span className="w-9 h-9 rounded-[8px] overflow-hidden shrink-0 flex items-center justify-center">
           <img
-            src="/images/whatsapp-icon.png"
+            src="./images/whatsapp-icon.png"
             alt="WhatsApp"
             className="w-full h-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
           />

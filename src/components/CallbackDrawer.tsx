@@ -438,7 +438,7 @@ export const CallbackDrawer: React.FC<CallbackDrawerProps> = ({ isOpen, context,
                       className="min-h-[44px] py-3 px-4 rounded-[10px] bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold inline-flex items-center justify-center gap-2 transition-colors"
                     >
                       <img
-                        src="/images/whatsapp-icon.png"
+                        src="./images/whatsapp-icon.png"
                         alt=""
                         aria-hidden="true"
                         className="w-4 h-4 rounded-[4px] object-cover"
